@@ -288,6 +288,14 @@
                 gap: 0.5rem;
             }
         }
+
+        @media (max-width: 480px) {
+            header { padding: 0.5rem 0; }
+            .header-container { gap: 0.4rem; }
+            .logo-text .tagline, .logo-text p { display: none; }
+            .header-nav { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; max-width: 100%; }
+            .header-nav a { white-space: nowrap; flex-shrink: 0; }
+        }
     </style>
 </head>
 <body>
@@ -444,7 +452,7 @@
                 <h3>خدمات سیار</h3>
                 <div class="service-item">
                     <span>تعویض باتری در محل (داخل شهر)</span>
-                    <span class="price-highlight">رایگان</span>
+                    <span class="price-highlight">تماس بگیرید</span>
                 </div>
                 <div class="service-item">
                     <span>تست باتری رایگان</span>
@@ -470,7 +478,7 @@
                 <div class="service-item">
                     <div>
                         <strong>پکیج اقتصادی</strong>
-                        <p style="font-size: 0.9rem; color: var(--text-light);">باتری + تعویض رایگان + گارانتی</p>
+                        <p style="font-size: 0.9rem; color: var(--text-light);">باتری + تعویض در محل + گارانتی</p>
                     </div>
                     <span class="price-highlight">قیمت ویژه</span>
                 </div>
@@ -519,6 +527,7 @@
     </main>
 
     <footer>
+        <p style="text-align:center;margin-bottom:0.75rem;">خودرو روشن نمی‌شود؟ <a href="/emdad-batri-yazd.html" style="color:inherit;text-decoration:underline;font-weight:700;">امداد باطری یزد</a></p>
         <div class="container">
             <p>&copy; ۱۴۰۳ امداد باتری یزد. تمامی حقوق محفوظ است.</p>
             <p>
